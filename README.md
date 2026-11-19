@@ -264,7 +264,9 @@ See [CONTRIBUTING](CONTRIBUTING.md). Report security problems privately as descr
 
 ## License
 
-[PolyForm Shield 1.0.0](LICENSE): you may use, change and redistribute the CLI for any purpose
-except providing a product that competes with it or with a product agnthub.sh provides with it,
-such as another agent registry. Releases up to v0.10.2 were published under the MIT License and
-stay available under it.
+[PolyForm Shield 1.0.0 with additional terms](LICENSE): you may use, change and redistribute
+the CLI except to provide competing products or to provide, operate, or maintain a hosted
+index or registry for others. Websites and services offered at `hep.dev` or any of its
+subdomains are exempt from both restrictions and may use the software commercially and
+for profit. The exception does not extend to other domains. Releases up to v0.10.2 were
+published under the MIT License and stay available under it.

@@ -4,6 +4,22 @@ Required Notice: Copyright 2026 Bernardo Heynemann (https://agnthub.sh)
 
 <https://polyformproject.org/licenses/shield/1.0.0>
 
+## Additional Terms: Hosted Indexes and hep.dev Exception
+
+The following additional terms modify the PolyForm Shield License 1.0.0 reproduced below. If these additional terms conflict with that license, these additional terms control.
+
+### Hosted Index Restriction
+
+You may not use the software, including the agnthub CLI, to provide, operate, or maintain a hosted index or registry for others, whether free of charge or for profit, except as permitted by the hep.dev Exception below. This restriction applies even if the hosted index or registry does not compete with a product of the licensor or its affiliates, and notwithstanding the New Products and Discontinued Products sections below.
+
+### hep.dev Exception
+
+You may use the software to provide, operate, or maintain websites and services offered at hep.dev or any subdomain of hep.dev, including hosted indexes and registries, for any purpose, including commercial use and for profit. For those websites and services, the Hosted Index Restriction and the Noncompete restriction do not apply. This exception does not authorize hosted indexes or registries offered at other domains merely because they use, link to, or are operated by the same person or entity as a hep.dev website or service.
+
+### Other Terms and Notices
+
+All other terms of the license remain in effect. When distributing any part of the software, you must include a copy of these additional terms, even if you provide the URL of the PolyForm Shield License instead of a copy of that license.
+
 ## Acceptance
 
 In order to get any license under these terms, you must agree to them as both strict obligations and conditions to all your licenses.
